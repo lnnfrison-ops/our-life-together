@@ -1,0 +1,11 @@
+{
+  "id": "./",
+  "name": "Our Life Together",
+  "short_name": "Our Life Together",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101820",
+  "theme_color": "#101820"
+}
