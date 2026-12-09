@@ -1,0 +1,1 @@
+Remplacer audio-test.html et ajouter les trois JPG à la racine. Garder les trois test-N.mp3 de V1. Ne pas remplacer index.html. Drive : connexion existante dans le même contexte de navigateur requise. Les trois MP3 sont envoyés, téléchargés en mémoire puis supprimés de Drive. Aucun partage public. Test de préchargement, pas de streaming distant continu.
