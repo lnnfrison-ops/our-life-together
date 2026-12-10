@@ -1,8 +1,0 @@
-Audio Lab — prototype indépendant
-Copier audio-test.html et les trois MP3 dans le dépôt GitHub Pages, sans remplacer index.html.
-Commit : Audio Lab - prototype HTML5 et Media Session
-Ouvrir https://lnnfrison-ops.github.io/our-life-together/audio-test.html dans Safari.
-Appuyer sur Lecture, verrouiller pendant 45 secondes, vérifier les transitions de tonalité.
-Déverrouiller et relever le journal. Tester ensuite depuis un raccourci écran d'accueil séparé.
-Les trois MP3 sont des tonalités synthétiques originales, pas des chansons commerciales.
-Aucun accès Drive ni convertisseur distant n'est configuré. Le lecteur ne garantit pas les transitions iOS en arrière-plan.
